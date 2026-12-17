@@ -2474,3 +2474,19 @@
 [2026-12-16 19:50:45] 價量已存 → /home/runner/work/stock/stock/data/price/price_20261216.json
 [2026-12-16 19:50:45] ===== 完成 =====
 [2026-12-16 19:50:45] 資料目錄: /home/runner/work/stock/stock/data
+[2026-12-17 16:24:01] ===== 開始抓取 2026-12-17 =====
+[2026-12-17 16:24:01] 損益表 2026_Q4 已存在，跳過
+[2026-12-17 16:24:02] 法人上市 [20261217] OK - 1341 筆（第 1 次）
+[2026-12-17 16:24:02] 價量上市 [20261217] OK - 1094 筆 TAIEX=38267.23
+[2026-12-17 16:24:02] 月營收 [listed] OK - 1089 筆
+[2026-12-17 16:24:03] 月營收 [otc] OK - 900 筆
+[2026-12-17 16:24:07] 價量上櫃 [20261217] OK - 876 筆
+[2026-12-17 16:24:07] 價量已存 → /home/runner/work/stock/stock/data/price/price_20261217.json
+[2026-12-17 16:24:27] 法人上櫃 [20261217] 第 1 次 ERROR - The read operation timed out
+[2026-12-17 16:24:28] 月營收 [emerging] ERROR - The read operation timed out
+[2026-12-17 16:24:28] 月營收已存 → /home/runner/work/stock/stock/data/revenue/revenue_2026_12.json
+[2026-12-17 16:24:43] 法人上櫃 [20261217] OK - 887 筆（第 2 次）
+[2026-12-17 16:24:43] 法人已存 → /home/runner/work/stock/stock/data/institution/institution_20261217.json
+[2026-12-17 16:24:43] 已刪除舊法人檔 → institution_20261202.json
+[2026-12-17 16:24:43] ===== 完成 =====
+[2026-12-17 16:24:43] 資料目錄: /home/runner/work/stock/stock/data
